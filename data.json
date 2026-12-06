@@ -66,7 +66,7 @@
       { "key": "quote",         "value": 5.0 },
       { "key": "share",         "value": 2.118 },
       { "key": "shareDm",       "value": 5.0 },
-      { "key": "shareCopyLink", "value": 0.0 },
+      { "key": "shareCopyLink", "value": 20.0 },
       { "key": "followAuthor",  "value": 4.0 },
       { "key": "click",         "value": 0.274 },
       { "key": "openLink",      "value": 0.2 },
@@ -81,7 +81,7 @@
     "negative": [
       { "key": "notDwelled",    "value": -0.02 },
       { "key": "blockAuthor",   "value": -31.2 },
-      { "key": "notInterested", "value": -53.07 },
+      { "key": "notInterested", "value": -55.72 },
       { "key": "muteAuthor",    "value": -58.8 },
       { "key": "report",        "value": -234.0 }
     ],
